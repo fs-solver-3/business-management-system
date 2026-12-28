@@ -1,0 +1,8 @@
+# Upload only README.md. The local code copies and archives stay on this PC.
+/composexpos/
+/dolibarr/
+/erpnext/
+/inventree/
+/tastyigniter/
+/zips/
+/docs/
